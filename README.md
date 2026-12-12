@@ -1,16 +1,24 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
 
-Currently, two official plugins are available:
+# Weather App - React & Vite
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Progetto di un'applicazione meteo sviluppata con React e Vite. L'obiettivo era creare un'interfaccia fluida, reattiva e piacevole per consultare le condizioni meteo in tempo reale.
 
-## React Compiler
+## Funzionalità principali
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Temi dinamici:** Lo sfondo cambia colore e stile (sole, nuvole, pioggia) in base ai dati meteo ricevuti dall'API.
+* **Layout Full-Screen:** Interfaccia estesa su tutto lo schermo per una migliore leggibilità.
+* **Gestione Preferiti:** Puoi aprire un pannello dedicato, salvare fino a 4 città e passare da una all'altra rapidamente con dei tasti dedicati nella barra di navigazione.
+* **Dettagli Meteo chiari:** La sidebar mostra la temperatura, l'umidità e la velocità del vento (convertita in km/h), accompagnate da emoji dinamiche.
 
-## Expanding the ESLint configuration
+## Tecnologie usate
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React
+* Vite
+* JavaScript / CSS
+
+## Come usarla
+
+1. (Opzionale) Imposta le tue città preferite tramite il modal dedicato.
+2. Consulta il meteo in tempo reale per la tua posizione o per le città salvate nella barra superiore.
