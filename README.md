@@ -22,3 +22,7 @@ Progetto di un'applicazione meteo sviluppata con React e Vite. L'obiettivo era c
 
 1. (Opzionale) Imposta le tue città preferite tramite il modal dedicato.
 2. Consulta il meteo in tempo reale per la tua posizione o per le città salvate nella barra superiore.
+
+## Live demo
+
+Il progetto è Online al seguente indirizzo : https://Lokill0.github.io/Meteo-app-react
